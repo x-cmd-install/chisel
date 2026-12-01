@@ -26,12 +26,12 @@ x install chisel
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.9 / 10**
+总评分: **5.3 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 0/23 approved changesets -- score normalized to 0
-- **Pinned-Dependencies** (1/10) — dependency not pinned by hash detected -- score normalized to 1
+- **Maintained** (4/10) — 2 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -47,7 +47,7 @@ x install chisel
 
 ## 流行度
 
-- **Star**: 16,837 · **Fork**: 1,635 · **开放 issue**: 360 · **贡献者**: 40
+- **Star**: 16,841 · **Fork**: 1,637 · **开放 issue**: 360 · **贡献者**: 40
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install chisel
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 2 | 0 | 0 |
-| last60d | 2026-10-01 | 1 | 1 | 3 | 2 | 1 | 2 |
-| 90d | 2026-09-01 | 1 | 1 | 8 | 2 | 1 | 2 |
-| last180d | 2026-06-03 | 7 | 6 | 13 | 4 | 5 | 15 |
-| 360d | 2025-12-05 | 9 | 8 | 17 | 6 | 7 | 19 |
-| last720d | 2024-12-10 | 10 | 11 | 22 | 10 | 19 | 24 |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 2 | 0 | 0 |
+| last60d | 2026-10-02 | 1 | 1 | 3 | 2 | 1 | 2 |
+| 90d | 2026-09-02 | 1 | 1 | 8 | 2 | 1 | 2 |
+| last180d | 2026-06-04 | 7 | 6 | 13 | 4 | 5 | 15 |
+| 360d | 2025-12-06 | 9 | 8 | 17 | 6 | 7 | 19 |
+| last720d | 2024-12-11 | 10 | 11 | 22 | 10 | 19 | 24 |
 
 ## Release 资产
 
@@ -158,4 +158,4 @@ chisel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:51:02Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:08:08Z._
