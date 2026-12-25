@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,924 · **Forks**: 1,643 · **Open issues**: 363 · **Contributors**: 40
+- **Stars**: 16,924 · **Forks**: 1,646 · **Open issues**: 363 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 60 · **Open PRs**: 54 · **Closed issues**: 165 · **Open issues**: 198 · **Commits**: 264
+- **Releases**: 43 · **Merged PRs**: 60 · **Open PRs**: 55 · **Closed issues**: 165 · **Open issues**: 198 · **Commits**: 264
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 1 | 1 | 2 | 1 | 1 |
-| last60d | 2026-10-25 | 1 | 1 | 4 | 4 | 1 | 1 |
-| 90d | 2026-09-25 | 2 | 2 | 8 | 4 | 2 | 3 |
-| last180d | 2026-06-27 | 8 | 6 | 13 | 6 | 5 | 15 |
-| 360d | 2025-12-29 | 10 | 9 | 18 | 8 | 8 | 20 |
-| last720d | 2025-01-03 | 11 | 12 | 23 | 12 | 18 | 25 |
+| 30d | 2026-11-25 | 1 | 1 | 2 | 2 | 1 | 1 |
+| last60d | 2026-10-26 | 1 | 1 | 4 | 4 | 1 | 1 |
+| 90d | 2026-09-26 | 2 | 2 | 9 | 4 | 2 | 3 |
+| last180d | 2026-06-28 | 8 | 6 | 14 | 6 | 5 | 15 |
+| 360d | 2025-12-30 | 10 | 9 | 19 | 8 | 8 | 20 |
+| last720d | 2025-01-04 | 11 | 12 | 24 | 12 | 18 | 25 |
 
 ## Release assets
 
@@ -158,4 +158,4 @@ Install metadata for chisel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:04Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:58:45Z._
