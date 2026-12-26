@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7927,
       "digest": "sha256:3325356ec5e5ebb53da393af1cd3b1a2cafd1d69eb2edf30f7f71485af26427c",
-      "download_count": 1182,
+      "download_count": 1348,
       "created_at": "2026-12-19T13:37:23Z",
       "updated_at": "2026-12-19T13:37:24Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4867428,
       "digest": "sha256:88f5bc1907629a2e001596ded6885802bda1904fbfdd6ab84503f9c702219c6e",
-      "download_count": 237,
+      "download_count": 266,
       "created_at": "2026-12-19T13:37:30Z",
       "updated_at": "2026-12-19T13:37:31Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_darwin_amd64.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4491920,
       "digest": "sha256:83bb6be45b741cc6e392731fd84a73100cdfcea8f9bab4e8677195b965f441e8",
-      "download_count": 433,
+      "download_count": 505,
       "created_at": "2026-12-19T13:37:28Z",
       "updated_at": "2026-12-19T13:37:29Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_darwin_arm64.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4767162,
       "digest": "sha256:a56011a659e5597457bcc6dd876713ed750798b025aaffa82d3f397654a3592a",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-12-19T13:37:21Z",
       "updated_at": "2026-12-19T13:37:22Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_386.apk"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4626950,
       "digest": "sha256:38261457864fe202278b1463cc3de928b169dc72b60e45f7b3ed8d4e9d83e673",
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2026-12-19T13:37:10Z",
       "updated_at": "2026-12-19T13:37:10Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_386.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4608102,
       "digest": "sha256:e6915be329c70f7815cb9c8124ca30d5497d08cf63d1a7d18ee2a307e71cb404",
-      "download_count": 81,
+      "download_count": 85,
       "created_at": "2026-12-19T13:37:24Z",
       "updated_at": "2026-12-19T13:37:25Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_386.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4609514,
       "digest": "sha256:ddf53c4dccadbb4d17f87e115f6feb96ae4111f1f1a61ff5fd4aefff5fb7390a",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-12-19T13:37:16Z",
       "updated_at": "2026-12-19T13:37:17Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_386.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4959228,
       "digest": "sha256:73b23c0bc1cc3b2141e54467df0a7dfc92e102ce02f339b15c0504744cca73c9",
-      "download_count": 89,
+      "download_count": 99,
       "created_at": "2026-12-19T13:37:18Z",
       "updated_at": "2026-12-19T13:37:19Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_amd64.apk"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4800744,
       "digest": "sha256:9c984ff4f0b11ff48d20fc944559d50a82dc5cb7bd68b61f0ccb321423367457",
-      "download_count": 114,
+      "download_count": 131,
       "created_at": "2026-12-19T13:37:08Z",
       "updated_at": "2026-12-19T13:37:09Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4782085,
       "digest": "sha256:7bf37f8e577d702eecf8c479d56a8aef14f75a34e46d0c91f5072dca47be4c61",
-      "download_count": 6428,
+      "download_count": 7149,
       "created_at": "2026-12-19T13:37:28Z",
       "updated_at": "2026-12-19T13:37:29Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_amd64.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4783430,
       "digest": "sha256:89364b42c7435363b1b00d7e90639b74d4e8e95b7c102492c0787bb6ff08f8c9",
-      "download_count": 297,
+      "download_count": 328,
       "created_at": "2026-12-19T13:37:15Z",
       "updated_at": "2026-12-19T13:37:15Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_amd64.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 4469172,
       "digest": "sha256:e52fdd0271b091be972430d26861058ac0aa9d9519552c16c862b5446023340d",
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2026-12-19T13:37:21Z",
       "updated_at": "2026-12-19T13:37:22Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_arm64.apk"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 4317715,
       "digest": "sha256:6b820301588e7ba20929d9305a687cd8a960ba6fd087dcdf4c9616d2c995bc6b",
-      "download_count": 730,
+      "download_count": 877,
       "created_at": "2026-12-19T13:37:24Z",
       "updated_at": "2026-12-19T13:37:25Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_arm64.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 4319266,
       "digest": "sha256:b273c61d9aad09a519d77cd25e2fab5913a3e28d8bf7567ebe836fbea33c10eb",
-      "download_count": 297,
+      "download_count": 328,
       "created_at": "2026-12-19T13:37:21Z",
       "updated_at": "2026-12-19T13:37:22Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_arm64.rpm"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 4576545,
       "digest": "sha256:5a637532055aef3a54f6d6d2623cb1a0f1c1dc16561c0681a089e45b46292bb1",
-      "download_count": 25,
+      "download_count": 27,
       "created_at": "2026-12-19T13:37:25Z",
       "updated_at": "2026-12-19T13:37:25Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_armv6.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 4568576,
       "digest": "sha256:63170458b3bbba6ec07ffd4015e18bfe0e04738f564f13604d0f23c088821040",
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2026-12-19T13:37:31Z",
       "updated_at": "2026-12-19T13:37:31Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_linux_armv7.gz"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 4827723,
       "digest": "sha256:1d8ea16f93be582719d85a65f7dbaffad76427260d9b69c1a2e679210776ccc3",
-      "download_count": 138,
+      "download_count": 146,
       "created_at": "2026-12-19T13:37:27Z",
       "updated_at": "2026-12-19T13:37:28Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_windows_386.zip"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 4931601,
       "digest": "sha256:304e85bf9d095b590f682d695c433e9b0506376cd7bb029155669106f6095d85",
-      "download_count": 2779,
+      "download_count": 3250,
       "created_at": "2026-12-19T13:37:27Z",
       "updated_at": "2026-12-19T13:37:28Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_windows_amd64.zip"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 4416119,
       "digest": "sha256:9d800d72f1f1e3ba0bca4497a5b952123f12f3dc1db63881c8562685a5be90b1",
-      "download_count": 204,
+      "download_count": 227,
       "created_at": "2026-12-19T13:37:27Z",
       "updated_at": "2026-12-19T13:37:28Z",
       "browser_download_url": "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_windows_arm64.zip"
