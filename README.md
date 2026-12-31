@@ -26,13 +26,13 @@ Total: **9,604** lines of code across **94** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.3 / 10**
+Overall score: **5.5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/23 approved changesets -- score normalized to 0
-- **Maintained** (4/10) — 2 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 4
+- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,947 · **Forks**: 1,648 · **Open issues**: 363 · **Contributors**: 40
+- **Stars**: 16,952 · **Forks**: 1,650 · **Open issues**: 367 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 60 · **Open PRs**: 55 · **Closed issues**: 165 · **Open issues**: 198 · **Commits**: 264
+- **Releases**: 43 · **Merged PRs**: 60 · **Open PRs**: 58 · **Closed issues**: 165 · **Open issues**: 202 · **Commits**: 264
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 2 | 2 | 1 | 1 |
-| last60d | 2026-10-31 | 1 | 1 | 3 | 4 | 1 | 1 |
-| 90d | 2026-10-01 | 2 | 2 | 5 | 4 | 2 | 3 |
-| last180d | 2026-07-03 | 7 | 6 | 12 | 6 | 3 | 15 |
-| 360d | 2026-01-04 | 10 | 9 | 19 | 8 | 8 | 20 |
-| last720d | 2025-01-09 | 11 | 12 | 24 | 12 | 18 | 25 |
+| 30d | 2026-12-01 | 1 | 1 | 5 | 2 | 5 | 1 |
+| last60d | 2026-11-01 | 1 | 1 | 6 | 4 | 5 | 1 |
+| 90d | 2026-10-02 | 2 | 2 | 8 | 4 | 6 | 3 |
+| last180d | 2026-07-04 | 7 | 6 | 15 | 6 | 7 | 15 |
+| 360d | 2026-01-05 | 10 | 9 | 22 | 8 | 12 | 20 |
+| last720d | 2025-01-10 | 11 | 12 | 27 | 12 | 21 | 25 |
 
 ## Release assets
 
@@ -158,4 +158,4 @@ Install metadata for chisel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:20:43Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:41Z._
