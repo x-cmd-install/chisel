@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,952 · **Forks**: 1,650 · **Open issues**: 367 · **Contributors**: 40
+- **Stars**: 16,958 · **Forks**: 1,651 · **Open issues**: 367 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 5 | 2 | 5 | 1 |
-| last60d | 2026-11-01 | 1 | 1 | 6 | 4 | 5 | 1 |
-| 90d | 2026-10-02 | 2 | 2 | 8 | 4 | 6 | 3 |
-| last180d | 2026-07-04 | 7 | 6 | 15 | 6 | 7 | 15 |
-| 360d | 2026-01-05 | 10 | 9 | 22 | 8 | 12 | 20 |
-| last720d | 2025-01-10 | 11 | 12 | 27 | 12 | 21 | 25 |
+| 30d | 2026-12-02 | 1 | 1 | 4 | 1 | 4 | 1 |
+| last60d | 2026-11-02 | 1 | 1 | 6 | 4 | 5 | 1 |
+| 90d | 2026-10-03 | 2 | 2 | 8 | 4 | 6 | 3 |
+| last180d | 2026-07-05 | 7 | 6 | 15 | 6 | 7 | 15 |
+| 360d | 2026-01-06 | 10 | 9 | 22 | 8 | 12 | 20 |
+| last720d | 2025-01-11 | 11 | 12 | 27 | 12 | 21 | 25 |
 
 ## Release assets
 
@@ -158,4 +158,4 @@ Install metadata for chisel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:41Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:51:10Z._
